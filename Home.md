@@ -1,6 +1,4 @@
-Welcome to the biostar-central wiki!
-
-# Biostar Documentation
+### Welcome to the Biostar Documentation
 
 * [Setup](setup)
 * [Authentication](authentication)
