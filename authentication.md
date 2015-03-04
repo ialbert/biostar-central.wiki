@@ -1,6 +1,6 @@
 # Social authentication
 
-&bull; back to [Documentation Home](index.md)
+&bull; back to [Documentation Home](Home)
 
 The social logins settings will need to be initialized with the proper authentication
 parameters. In most cases this involves setting up an account at the provider then
