@@ -1,6 +1,6 @@
 # Site setup and customization
 
-&bull; back to [Documentation Home](index.md)
+&bull; back to [Documentation Home](Home)
 
 **Important**: You should not need to directly modify the settings or template files
 that come with the source code distribution. Doing so will only make your life
