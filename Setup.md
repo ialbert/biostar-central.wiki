@@ -10,7 +10,7 @@ The correct approach is to create copies of the files under new names and
 use those. We'll run through an example of creating a
 new custom site called ``Simple Q&A``.
 
-Please also note that site customization is a different topic than that of [site deployment](deploy.md).
+Please also note that site customization is a different topic than that of [site deployment](deploy).
 
 ## The settings file
 
